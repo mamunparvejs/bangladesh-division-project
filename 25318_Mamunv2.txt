@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bangladesh Divisions</title>
+
+    <style>
+        body { font-family: Arial; margin: 20px; }
+        h1 { color: darkgreen; }
+        table { border-collapse: collapse; }
+        th { background-color: #f2f2f2; }
+        img { border-radius: 8px; }
+        p { font-size: 14px; }
+        footer {
+            margin-top: 40px;
+            padding: 15px;
+            text-align: center;
+            background-color: #222;
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1 align="center">Welcome to the Beauty of Bangladesh</h1>
+<h1 align="center">The Beautiful Country we have, we love Bangladesh</h1>
+<h1 align="center">Division wise historic place</h1>
+<table border="1" width="100%" cellspacing="0" cellpadding="10">
+
+<!-- DHAKA -->
+<tr><th colspan="3"><h2>Dhaka Division</h2></th></tr>
+<tr>
+<td align="center">
+Lalbagh Fort<br>
+<img src="Lalbagh Fort.jpg" width="200">
+<p>17th-century Mughal fort in Old Dhaka.</p>
+</td>
+
+<td align="center">
+Ahsan Manzil<br>
+<img src="2. Ahsan Manzil.jpg" width="200">
+<p>Historic pink palace of the Nawabs.</p>
+</td>
+
+<td align="center">
+Sonargaon<br>
+<img src="Sonargaon.jfif" width="200">
+<p>Ancient capital with rich heritage.</p>
+</td>
+</tr>
+
+<!-- CHATTOGRAM -->
+<tr><th colspan="3"><h2>Chattogram Division</h2></th></tr>
+<tr>
+<td align="center">
+Cox's Bazar<br>
+<img src="Cox's Bazar.avif" width="200">
+<p>World’s longest natural sea beach.</p>
+</td>
+
+<td align="center">
+Saint Martin<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/St_Martin%27s_Island.jpg" width="200">
+<p>Coral island with clear blue water.</p>
+</td>
+
+<td align="center">
+Bandarban<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Bandarban.jpg" width="200">
+<p>Hilly district with scenic beauty.</p>
+</td>
+</tr>
+
+<!-- SYLHET -->
+<tr><th colspan="3"><h2>Sylhet Division</h2></th></tr>
+<tr>
+<td align="center">
+Jaflong<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Jaflong.jpg" width="200">
+<p>Stone collection area near hills.</p>
+</td>
+
+<td align="center">
+Ratargul<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Ratargul.jpg" width="200">
+<p>Only swamp forest in Bangladesh.</p>
+</td>
+
+<td align="center">
+Srimangal<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Sreemangal.jpg" width="200">
+<p>Famous for tea gardens.</p>
+</td>
+</tr>
+
+<!-- RAJSHAHI -->
+<tr><th colspan="3"><h2>Rajshahi Division</h2></th></tr>
+<tr>
+<td align="center">
+Paharpur<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Paharpur.jpg" width="200">
+<p>UNESCO-listed Buddhist monastery.</p>
+</td>
+
+<td align="center">
+Mahasthangarh<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Mahasthangarh.jpg" width="200">
+<p>Ancient archaeological site.</p>
+</td>
+
+<td align="center">
+Padma River<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Padma_River.jpg" width="200">
+<p>Major river of Bangladesh.</p>
+</td>
+</tr>
+
+<!-- KHULNA -->
+<tr><th colspan="3"><h2>Khulna Division</h2></th></tr>
+<tr>
+<td align="center">
+Sundarbans<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Sundarbans.jpg" width="200">
+<p>Largest mangrove forest in the world.</p>
+</td>
+
+<td align="center">
+Sixty Dome Mosque<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Sixty_Dome_Mosque.jpg" width="200">
+<p>Historic mosque in Bagerhat.</p>
+</td>
+
+<td align="center">
+Mongla Port<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Mongla_Port.jpg" width="200">
+<p>Second largest seaport.</p>
+</td>
+</tr>
+
+<!-- BARISAL -->
+<tr><th colspan="3"><h2>Barisal Division</h2></th></tr>
+<tr>
+<td align="center">
+Kuakata<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Kuakata.jpg" width="200">
+<p>Sea beach for sunrise & sunset view.</p>
+</td>
+
+<td align="center">
+Floating Market<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Floating_market.jpg" width="200">
+<p>Market on boats in rivers.</p>
+</td>
+
+<td align="center">
+Durga Sagar<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2c/Durga_Sagar.jpg" width="200">
+<p>Largest pond in southern Bangladesh.</p>
+</td>
+</tr>
+
+<!-- RANGPUR -->
+<tr><th colspan="3"><h2>Rangpur Division</h2></th></tr>
+<tr>
+<td align="center">
+Tajhat Palace<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Tajhat_Palace.jpg" width="200">
+<p>Historic zamindar palace.</p>
+</td>
+
+<td align="center">
+Kantaji Temple<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Kantaji_Temple.jpg" width="200">
+<p>Terracotta Hindu temple.</p>
+</td>
+
+<td align="center">
+Nilphamari<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6c/Nilphamari.jpg" width="200">
+<p>Known for natural beauty.</p>
+</td>
+</tr>
+
+<!-- MYMENSINGH -->
+<tr><th colspan="3"><h2>Mymensingh Division</h2></th></tr>
+<tr>
+<td align="center">
+Brahmaputra River<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Birahimpur.jpg" width="200">
+<p>Major river flowing through Mymensingh.</p>
+</td>
+
+<td align="center">
+Muktagacha Zamindar Bari<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Muktagacha.jpg" width="200">
+<p>Historic landlord house.</p>
+</td>
+
+<td align="center">
+Garo Hills<br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Garo_Hills.jpg" width="200">
+<p>Hilly forest area with tribal culture.</p>
+</td>
+</tr>
+
+</table>
+
+<footer>
+    <h5> Powered by Inovate: Mamun; IIT-JU: Web Programing, Proud Student of Repected Md. Mahmudur Rahman Sir </h5>
+</footer>
+
+</body>
+</html>
